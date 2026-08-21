@@ -1,0 +1,28 @@
+CORREÇÃO V59.1
+
+O erro aconteceu porque já existe no Supabase uma tabela antiga chamada "produtos".
+
+Agora vamos usar:
+public.produtos_mm
+
+PASSO 1
+Supabase -> SQL Editor -> New query
+Cole/executa SUPABASE_PRODUTOS_V59_1.sql inteiro.
+
+PASSO 2
+Se aparecer:
+produtos_mm | 0
+deu certo.
+
+PASSO 3
+No GitHub, substitua somente:
+supabase-products.js
+
+Se você AINDA NÃO colocou os outros arquivos da V59 no GitHub, use também os arquivos do pacote V59 anterior:
+- data.js
+- admin.html
+- index.html
+- scanner.html
+- sw.js
+
+NÃO apague a tabela antiga "produtos".
