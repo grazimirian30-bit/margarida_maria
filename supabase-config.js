@@ -1,5 +1,5 @@
-window.MM_SUPABASE={
-  url:'https://akwmdfjcfpgmvbhmiqam.supabase.co',
-  key:'sb_publishable_70uwWsDJ6HdakPy5YEIf6w_NLZfNhxg',
-  adminEmail:'margaridamaria9530@gmail.com'
+window.MM_SUPABASE = {
+  url: 'https://sehtqiscajycmjlgpraw.supabase.co',
+  key: 'sb_publishable_SPNlLWo6wPdqcIj3vPWsIQ_JxSuqmy2',
+  adminEmail: 'margaridamaria9530@gmail.com'
 };
